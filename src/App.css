@@ -1,0 +1,54 @@
+.body {
+  height: 120vh;
+  background-image: url(./Components/images/hero.jpg);
+  background-size: cover;
+}
+
+.sec {
+
+  /*background-color: #091d33;*/
+}
+
+
+/*.now {
+  height: 25px;
+  border-left: 1px solid rgb(226 232 240);
+
+}*/
+.anc:hover {
+  color: #38bdf8;
+}
+
+.peal {
+  color: #38bdf8;
+
+}
+
+.key::placeholder {
+  color: #cbd5e1;
+  position: absolute;
+  right: 175px;
+}
+
+.key {
+  background-color: #1e293b;
+
+}
+
+.pls {
+  color: #64748b;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.key {
+  padding: 12px 100px 11px 50px;
+}
+
+h3 {
+  opacity: 0.5;
+}
+
+.ico {
+  color: red;
+}
